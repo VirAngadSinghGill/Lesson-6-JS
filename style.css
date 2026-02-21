@@ -1,0 +1,30 @@
+#title
+{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+#email
+{
+    background-color: greenyellow;
+    box-shadow: 5px 5px 6px yellowgreen;
+}
+#password
+{
+    background-color: lightskyblue;
+     box-shadow: 5px 5px 6px lightblue;
+}
+#age
+{
+    background-color: red;
+     box-shadow: 5px 5px 6px lightcoral;
+}
+#button
+{
+    background-color: yellow;
+    padding: 5px;
+}
+#message
+{
+    font-weight: bolder;
+    font-size: 25px;
+}
